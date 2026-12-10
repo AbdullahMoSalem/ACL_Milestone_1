@@ -1,0 +1,19 @@
+# Dataset (download from Kaggle; see README)
+archive/
+*.csv
+
+# Study guides, course brief and drafts
+*_guide.pdf
+*_Summary.pdf
+GUC_*.pdf
+*.docx
+*CHANGELOG.md
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+._*
+__MACOSX/
